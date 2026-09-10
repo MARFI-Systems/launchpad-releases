@@ -1,0 +1,21 @@
+name: Trivy Security Scan
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    - cron: '17 13 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  trivy:
+    uses: MARFI-Systems/trivy-security-scan/.github/workflows/trivy-scan.yml@main
+    permissions:
+      contents: read
+      issues: write
