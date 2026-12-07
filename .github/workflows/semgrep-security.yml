@@ -1,0 +1,21 @@
+name: Semgrep Code Scan
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    - cron: '47 13 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  semgrep:
+    uses: MARFI-Systems/trivy-security-scan/.github/workflows/semgrep-scan.yml@ecf7e0f49f39042880efbbeb7aa75d57322e091b
+    permissions:
+      contents: read
+      issues: write
