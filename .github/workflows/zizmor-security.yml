@@ -1,0 +1,21 @@
+name: Zizmor Workflow Scan
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    - cron: '47 14 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  zizmor:
+    uses: MARFI-Systems/trivy-security-scan/.github/workflows/zizmor-scan.yml@ba5e50d7560f44fea2b971a80fec68bb41f84933
+    permissions:
+      contents: read
+      issues: write
