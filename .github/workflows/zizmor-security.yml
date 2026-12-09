@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   zizmor:
-    uses: MARFI-Systems/trivy-security-scan/.github/workflows/zizmor-scan.yml@0f5fd87712b1e647b3d76f392490885bae705a85
+    uses: MARFI-Systems/trivy-security-scan/.github/workflows/zizmor-scan.yml@189e435e972ba1d964889591accab6558a60b48e
     permissions:
       contents: read
       issues: write
