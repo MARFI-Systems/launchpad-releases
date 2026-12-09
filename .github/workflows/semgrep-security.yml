@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   semgrep:
-    uses: MARFI-Systems/trivy-security-scan/.github/workflows/semgrep-scan.yml@ecf7e0f49f39042880efbbeb7aa75d57322e091b
+    uses: MARFI-Systems/trivy-security-scan/.github/workflows/semgrep-scan.yml@189e435e972ba1d964889591accab6558a60b48e
     permissions:
       contents: read
       issues: write
